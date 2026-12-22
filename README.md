@@ -8,5 +8,3 @@
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 
 詳しくは [maco165 のページ](https://maco165.github.io/) を見てね
-
-[X](https://x.com/maco165_rust) · [Qiita](https://qiita.com/maco165)
